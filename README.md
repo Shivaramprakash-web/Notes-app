@@ -65,4 +65,4 @@ The application provides a sticky-note-style interface to manage notes.
 
 Shivaram Prakash
 
-GitHub: https://github.com/Shivaramprakash
+GitHub: https://github.com/Shivaramprakash-web
